@@ -6,7 +6,7 @@ class App extends Component {
     super();
     this.state = {
       data: {
-        name: "BHARADWAJ",
+        name: "GOWTHAM",
         Role: "Developer",
         bio: "I am a passionate developer with experience in building web applications.",
         status: [{label:"POSTS",value: "84"},
@@ -22,7 +22,7 @@ class App extends Component {
     return (
       <div className='app'>
          <div className='profile'>
-          <img  src={BASEURL + "/ARJUN.jpeg"} alt='Profile' />
+          <img  src={BASEURL + "/Gowtha.jpeg"} alt='Profile' />
           <div className='info'>
              <legend className='name'>{data.name}</legend>
              <legend className='role'>{data.Role}</legend>

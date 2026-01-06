@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/Arjun-1307/p002.git",
+  "homepage": "https://github.com/Gowtham-3932/p002.git",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
